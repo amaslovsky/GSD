@@ -454,3 +454,9 @@ The container is designed to deploy to AWS App Runner, Render, or any container 
 - Portfolio visualization: heatmap renders with correct colors, P&L chart has data points
 - AI chat (mocked): send a message, receive a response, trade execution appears inline
 - SSE resilience: disconnect and verify reconnection
+
+---
+
+## 14. Review
+
+Open questions and follow-up findings are tracked in `planning/REVIEW.md`, not inline here. Resolve each item there and fold the resolution back into the relevant numbered section above when actioned.
