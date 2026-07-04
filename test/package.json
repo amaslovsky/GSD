@@ -1,0 +1,10 @@
+{
+  "name": "finally-integration-tests",
+  "version": "1.0.0",
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.46.0",
+    "@types/node": "^26.1.0",
+    "typescript": "^5.5.0"
+  }
+}
